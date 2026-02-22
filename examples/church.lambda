@@ -1,0 +1,7 @@
+# Church numeral examples
+zero
+one
+two
+
+# Church arithmetic (simplified)
+let succ = λn.λf.λx.f (n f x) in succ zero

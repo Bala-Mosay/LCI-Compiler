@@ -1,0 +1,8 @@
+# Basic lambda calculus examples
+λx.x
+(λx.x) 5
+(λx.λy.x) a b
+
+# Church booleans
+true
+false
